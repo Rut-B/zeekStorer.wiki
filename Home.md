@@ -5,7 +5,9 @@ first page : logo + animation -lowad data,
 https://play.google.com/store/apps/details?id=com.docstorer.app
 
 **efficient links:**
+
 URL service get location:
+
 https://www.latlong.net/place/jerusalem-israel-898.html 
 
 https://maps.googleapis.com/maps/api/place/findplacefromtext/json?input=zara&inputtype=textquery&fields=photos,formatted_address,name,opening_hours,rating&locationbias=circle:200@31.771959,%2035.217018&key=AIzaSyD1AhkL3xRtCejIj22i6A64AOVPG3_se-o
@@ -16,7 +18,7 @@ https://developers.google.com/places/android-sdk/place-details
 
 https://developers.google.com/android/reference/com/google/android/gms/location/places/Place
 
-**image processing: **
+** image processing: **
 
 https://codelabs.developers.google.com/codelabs/mobile-vision-ocr/#8
 
